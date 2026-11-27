@@ -1,8 +1,0 @@
-Credits and licences
-- All lesson text, slides, prompts, examples and designs: original work created for দক্ষ AI.
-- Narration voice: generated with the Coqui TTS engine (MPL-2.0) using the Bangla VITS female voice model by
-  @mobassir94 (Apache License 2.0), trained on the IIT Madras Indic TTS database.
-- Fonts: Hind Siliguri and Baloo Da 2 — SIL Open Font License 1.1.
-- Product and platform names (ChatGPT, Gemini, Claude, Canva, Fiverr, Upwork, Google, LinkedIn, etc.) are trademarks of
-  their owners and are mentioned only to describe what is taught. দক্ষ AI is not affiliated with or endorsed by them.
-- The chat windows in the videos are generic illustrations, not screenshots of any real product.
